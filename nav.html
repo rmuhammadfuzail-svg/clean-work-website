@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            display: inline-block;
+            position: relative;
+        }
+
+        ul li a {
+            display: block;
+            padding: 20px 25px;
+            color: gray;
+            text-decoration: none;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        ul li ul.dropdown li {
+            display: block;
+        }
+
+        ul li ul.dropdown {
+            width: 100%;
+            position: absolute;
+            z-index: 999;
+            display: none;
+        }
+
+        ul li a:hover {
+            color: orangered;
+        }
+
+        ul li:hover ul.dropdown {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="">home</a></li>
+        <li><a href="">about gotto</a></li>
+        <li>
+            <a href="">pages <img src="./images/screenshort/dropdown button.png" alt=""></a>
+            <ul class="dropdown">
+                <li><a href="">job listing</a></li>
+                <li><a href="">job details</a></li>
+            </ul>
+        </li>
+        <li><a href="">contact</a></li>
+    </ul>
+</body>
+</html>
